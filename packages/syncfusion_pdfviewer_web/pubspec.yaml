@@ -1,7 +1,6 @@
-
 name: syncfusion_pdfviewer_web
 description: Web platform implementation of the Flutter PDF Viewer library that lets you view the PDF documents seamlessly and efficiently.
-version: 32.1.19
+version: 32.2.9
 homepage: https://github.com/syncfusion/flutter-widgets/tree/master/packages/syncfusion_pdfviewer_web
 
 environment:
@@ -21,5 +20,9 @@ dependencies:
   flutter_web_plugins:
     sdk: flutter
   web: ^1.0.0
-  syncfusion_pdfviewer_platform_interface:
-    path: ../syncfusion_flutter_pdfviewer_platform_interface
+  syncfusion_pdfviewer_platform_interface: ^32.2.9
+    
+      
+      
+      
+

@@ -1,6 +1,6 @@
 ﻿# Flutter PDF Viewer Web library
 
-The web implementation of [Syncfusion® Flutter PDF Viewer](https://pub.dev/packages/syncfusion_flutter_pdfviewer) plugin.
+The web implementation of [Syncfusion<sup>&reg;</sup> Flutter PDF Viewer](https://pub.dev/packages/syncfusion_flutter_pdfviewer) plugin.
 
 ## Usage
 
@@ -12,7 +12,7 @@ This package is an endorsed implementation of `syncfusion_flutter_pdfviewer` for
 ...
 dependencies:
   ...
-  syncfusion_flutter_pdfviewer: ^20.3.0
+  syncfusion_flutter_pdfviewer: ^28.1.39
   ...
 ...
 ```
@@ -23,9 +23,18 @@ We have used [PdfJs](https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.4.456/pdf.m
 
 On your `web/index.html` file, add the following `script` tags, somewhere in the `body` of the document:
 
+For PdfJs library version 4.0 and above
 ```html
-<script src="//cdnjs.cloudflare.com/ajax/libs/pdf.js/2.4.456/pdf.min.js"></script>
+<script type="module" async>
+  import * as pdfjsLib from 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.9.155/pdf.min.mjs';
+  pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.9.155/pdf.worker.min.mjs";
+</script>
+```
+
+For PdfJs library versions below 4.0
+```html
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"></script>
 <script type="text/javascript">
-   pdfjsLib.GlobalWorkerOptions.workerSrc = "//cdnjs.cloudflare.com/ajax/libs/pdf.js/2.4.456/pdf.worker.min.js";
+  pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.worker.min.js";
 </script>
 ```
